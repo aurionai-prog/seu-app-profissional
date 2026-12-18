@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Seu App Profissional
+
+Quero que você crie essa ideia aí. Cria a estrutura, a parte visual bem bonita, que eu quero vender esse aplicativo aqui no Brasil e depois transformar ele também e vender fora. Mas a ideia é aqui no Brasil primeiro. Crie um aplicativo bem top mesmo. Use todo o seu conhecimento e habilidade pra fazer o melhor possível. Use todas as ferramentas pra fazer um aplicativo profissional, melhor do que todos que já tem no mercado.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/06221895-0e8f-410d-8967-45819d636d2a).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
