@@ -1,23 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
+import { createFileRoute } from '@tanstack/react-router';
+import { Experience } from '@/components/nuviluna';
+export const Route = createFileRoute('/')({
+ validateSearch: (search: Record<string, unknown>): { q?: string; category?: string } => ({ ...(typeof search['q'] === 'string' ? { q: search['q'] } : {}), ...(typeof search['category'] === 'string' ? { category: search['category'] } : {}) }),
+ head: () => ({meta:[{title:'Histórias para sonhar | Nuviluna'},{name:'description',content:'Histórias infantis para ouvir e ler em família. Descubra aventuras acolhedoras e uma nova forma de terminar o dia.'},{property:'og:title',content:'Histórias para sonhar | Nuviluna'},{property:'og:description',content:'Pequenas histórias, grandes sonhos. Uma experiência de áudio e leitura para a sua família.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),
+ component: Page,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
+function Page() {const search=Route.useSearch();const navigate=Route.useNavigate();return <Experience screen="home" q={search.q ?? ''} category={search.category ?? 'Todas'} onFilter={(q,category)=>{void navigate({to:'.',search:{...(q?{q}:{}),...(category!=='Todas'?{category}:{})},replace:true});}}/>;}

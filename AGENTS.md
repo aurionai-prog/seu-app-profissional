@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the web experience on TanStack Start, with semantic theme tokens and original CDN illustrations, to support a consistent cross-device presentation.
+- Initial story personalization is an explicitly labeled, ephemeral template demo; never present it as AI generation or saved account data.
